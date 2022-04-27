@@ -12,3 +12,7 @@ Slack-Channel: https://fhswfsoftengineering.slack.com
 Janik Lüttringhaus
 E-Mail: luettringhaus.janik@fh-swf.de
 Telefon: +4915770355318
+
+Murat Dursun
+E-Mail: dursun.murat@fh-swf.de
+Telefon: 0176 93067915
