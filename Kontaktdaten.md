@@ -7,3 +7,8 @@ Telefon: 0176/64866373
 
 
 Slack-Channel: https://fhswfsoftengineering.slack.com
+
+
+Janik Lüttringhaus
+E-Mail: luettringhaus.janik@fh-swf.de
+Telefon: +4915770355318
