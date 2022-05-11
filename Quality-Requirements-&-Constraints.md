@@ -3,3 +3,5 @@
 * Verlässliche Informationen
 * Möglichst geringe Ladezeiten
 * Geringe Down-Time
+
+* Geschrieben in Java
