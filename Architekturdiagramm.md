@@ -1,1 +1,1 @@
-![Architektur_20220531 drawio](https://user-images.githubusercontent.com/95693248/171224747-20aae1e2-cbf7-4907-8801-3807039147d8.png)
+![Architektur_20220531 drawio](https://user-images.githubusercontent.com/95693312/171431565-0b9ed87a-9cec-444c-9589-06623c5cd791.png)
