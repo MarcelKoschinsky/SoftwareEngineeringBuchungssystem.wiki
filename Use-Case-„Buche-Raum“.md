@@ -3,7 +3,7 @@
 |Name | Buche Raum |
 |Vorbedingung |Der Nutzer ist eingeloggt|
 |Erfolgsendbedingung|Ein Raum bestimmter wurde für einen bestimmten Zeitraum gebucht|
-|Fehlgeschlagene Endbedingung|Eine Fehlermedlung wurde generiert|
+|Fehlgeschlagene Endbedingung|Eine Fehlermeldung wurde generiert|
 |Actors|User/Benutzer|
 |Trigger|Nutzer startet den Raumbuchungsvorgang|
 |Basic Flow|1 Benutzer fragt einen leeren Raum für bestimmten Zeitraum an|
