@@ -5,5 +5,5 @@ In dem Folgenden PDF, ist das UseCase-Diagramm, zum Buchungssystem, zu finden.
 Überarbeitet von Marcel Koschinsky am 01.06.22:
 
 
-![UseCaseDiagramNew22020601](https://user-images.githubusercontent.com/57174550/171410234-41e2df26-15cf-4a07-80aa-425350be87fe.PNG)
+![UseCaseDiagramNewScreen](https://user-images.githubusercontent.com/57174550/171410575-1d617d21-f35a-4085-900d-44b9770a4836.PNG)
 
