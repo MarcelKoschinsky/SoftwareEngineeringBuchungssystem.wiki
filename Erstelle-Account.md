@@ -1,8 +1,13 @@
 Name:			erstelle Account
+
 Precondition:		Personendaten vorhanden, System funktionstüchtig
+
 Success End Condition: Account wurde erfolgreich angelegt
+
 Failed End Condition: 	Account Erstellung fehlgeschlagen
+
 Trigger: 		es wurde auf „Account erstellen“ auf der App geklickt
+
 Normal flow:		
 1.	Benutzer drückt auf „Account erstellen“
 2.	App holt sich Benutzerinformationen
