@@ -20,7 +20,7 @@ Alternate flows:
 4a. Benutzer möchte die Bestätigung per SMS erhalten
 4a1. Bestätigung per SMS schicken
 
-Extensions:
+Extentions:
 -
 
 Related Information: 
