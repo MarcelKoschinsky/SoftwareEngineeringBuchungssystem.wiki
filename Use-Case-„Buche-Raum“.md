@@ -2,7 +2,7 @@
 |---|---|
 |Name | Buche Raum |
 |Vorbedingung |Der Nutzer ist eingeloggt|
-|Erfolgsendbedingung|Ein Raum bestimmter wurde für einen bestimmten Zeitraum gebucht|
+|Erfolgsendbedingung|Ein bestimmter Raum wurde für einen bestimmten Zeitraum gebucht|
 |Fehlgeschlagene Endbedingung|Eine Fehlermeldung wurde generiert|
 |Actors|User/Benutzer|
 |Trigger|Nutzer startet den Raumbuchungsvorgang|
