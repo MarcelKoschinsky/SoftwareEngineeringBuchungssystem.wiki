@@ -1,1 +1,10 @@
 [Raumbuchungssystem.pptx](https://github.com/MarcelKoschinsky/SoftwareEngineeringBuchungssystem/files/9008807/Raumbuchungssystem.pptx)
+___
+![Praesi_Folie_1](https://user-images.githubusercontent.com/95693312/182208156-e23dce21-79d6-41a3-b2d9-efa7247b5f40.png)
+![Praesi_Folie_2](https://user-images.githubusercontent.com/95693312/182208179-cfd6958e-2be5-4eca-ba54-4440f0e6d1ea.png)
+![Praesi_Folie_3](https://user-images.githubusercontent.com/95693312/182208176-77f9e013-ad33-44f9-bbd9-edd64ded1a16.png)
+![Praesi_Folie_4](https://user-images.githubusercontent.com/95693312/182208175-41ae44e0-6cc1-4d46-b36a-c089cae23d23.png)
+![Praesi_Folie_5](https://user-images.githubusercontent.com/95693312/182208172-23b308f4-9cb9-42ff-80e9-2198c66fa3e6.png)
+![Praesi_Folie_6](https://user-images.githubusercontent.com/95693312/182208167-ece85aee-75c0-41f9-8d0d-3f1f014d1c96.png)
+![Praesi_Folie_7](https://user-images.githubusercontent.com/95693312/182208166-1055dd95-4dd7-4518-814c-9d42e99f1c09.png)
+![Praesi_Folie_8](https://user-images.githubusercontent.com/95693312/182208163-9d788ebf-22f5-42df-afca-6521ff0a3180.png)
