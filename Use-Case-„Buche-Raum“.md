@@ -4,7 +4,7 @@
 |Vorbedingung |Der Nutzer ist eingeloggt|
 |Erfolgsendbedingung|Ein bestimmter Raum wurde für einen bestimmten Zeitraum gebucht|
 |Fehlgeschlagene Endbedingung|Eine Fehlermeldung wurde generiert|
-|Actors|User/Benutzer|
+|Actors|User, RaumManager, GUI|
 |Trigger|Nutzer startet den Raumbuchungsvorgang|
 |Basic Flow|1 Benutzer fragt einen leeren Raum für bestimmten Zeitraum an|
 ||2 Raum wird gebucht |
