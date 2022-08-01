@@ -1,4 +1,4 @@
-Getestet wird der Raummanager in der Klasse RaumManagerTest
+Getestet wird der Raummanager in der Klasse RaumManagerTest.
 
 Die Use-Cases bucheRaum und storniereRaum werden hier jeweils mit JUnit-Tests getestet.
 
