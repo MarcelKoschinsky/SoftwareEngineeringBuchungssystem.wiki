@@ -1,1 +1,1 @@
-Welcome to the SoftwareEngineeringBuchungssystem wiki!
+**Herzlich Willkommen im Wiki!**
